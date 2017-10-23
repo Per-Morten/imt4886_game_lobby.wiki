@@ -1,1 +1,8 @@
-Welcome to the imt4886_game_lobby wiki!
+Game lobby wiki:
+Daily Scrums
+
+Retrospectives
+
+Product Owner
+
+
