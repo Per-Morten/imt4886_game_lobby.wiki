@@ -1,4 +1,4 @@
-Game lobby wiki:
+Game lobby wiki:  
 Daily Scrums
 
 Retrospectives
