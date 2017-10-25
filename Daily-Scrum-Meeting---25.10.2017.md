@@ -3,7 +3,8 @@
 * If time is available, finish the stale db entry cleanup script. If not then this will be finished sometime throughout the week. 
 
 ### Kristian
-* Did not show up for meeting
+* Planning to work on API calls today.
+* Also making wrappers for these.
 
 ### Petter
 * Planning to implement the website.
