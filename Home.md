@@ -1,5 +1,6 @@
 Game lobby wiki:  
 Daily Scrums
+* [28.10.2017](https://github.com/Per-Morten/imt4886_game_lobby/wiki/Daily-Scrum-Meeting---28.10.2017)
 * [25.10.2017](https://github.com/Per-Morten/imt4886_game_lobby/wiki/Daily-Scrum-Meeting---25.10.2017)
 * [Post 23.10.2017](https://github.com/Per-Morten/imt4886_game_lobby/wiki/Post-Daily-Scrum-Meeting-23.10.2017)
 * [23.10.2017](https://github.com/Per-Morten/imt4886_game_lobby/wiki/Daily-Scrum-Meeting---23.10.2017)
