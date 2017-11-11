@@ -14,4 +14,4 @@ Retrospectives
 Product Owner
 * [18.10.2017 - Meeting with Simon](https://github.com/Per-Morten/imt4886_game_lobby/wiki/18.10.2017---Meeting-with-Simon)
 
-
+Other
