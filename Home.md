@@ -15,4 +15,4 @@ Product Owner
 * [18.10.2017 - Meeting with Simon](https://github.com/Per-Morten/imt4886_game_lobby/wiki/18.10.2017---Meeting-with-Simon)
 
 Other
-* [11.11.2017 Looking at learning outcomes](https://github.com/Per-Morten/imt4886_game_lobby/wiki/Looking-at-learning-outcomes---11.11.2017)
+* [11.11.2017 - Looking at learning outcomes](https://github.com/Per-Morten/imt4886_game_lobby/wiki/Looking-at-learning-outcomes---11.11.2017)
