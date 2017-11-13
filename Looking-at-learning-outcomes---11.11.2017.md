@@ -22,4 +22,7 @@
 	* Discord for communication and meetings. 
 	* Toggl for time tracking. 
 	* Focused on using story points. We mostly used story points to work as a measure of complexity. Was hard to work with when we were doing exploratory work as we had no idea how much time that could take. 
+        * Planning/Retrospective meetings done together. Daily Scrum was handled through Discord.
+
+
 
