@@ -12,7 +12,11 @@ Retrospectives
 * [17.10.2017 - Post sprint 3 meeting](https://github.com/Per-Morten/imt4886_game_lobby/wiki/Post-sprint-3-meeting)
 
 Product Owner
+* [04.09.2017 - Initial meeting with Simon](https://github.com/Per-Morten/imt4886_game_lobby/wiki/initial-product-owner-meeting-04-09-2017)
+* [02.10.2017 - Meeting with Simon](https://github.com/Per-Morten/imt4886_game_lobby/wiki/product-owner-meeting-02-10-2017)
 * [18.10.2017 - Meeting with Simon](https://github.com/Per-Morten/imt4886_game_lobby/wiki/18.10.2017---Meeting-with-Simon)
 
 Other
+* [02.09.2017 - Startup group meeting](https://github.com/Per-Morten/imt4886_game_lobby/wiki/initial-meeting-02-09-2017)
+* [13.09.2017 - Decide on Loopback meeting](https://github.com/Per-Morten/imt4886_game_lobby/wiki/meeting-13-09-2017)
 * [11.11.2017 - Looking at learning outcomes](https://github.com/Per-Morten/imt4886_game_lobby/wiki/Looking-at-learning-outcomes---11.11.2017)
