@@ -13,8 +13,8 @@ Retrospectives
 
 Product Owner
 * [18.10.2017 - Meeting with Simon](https://github.com/Per-Morten/imt4886_game_lobby/wiki/Meeting-with-Simon---18.10.2017)
-* [04.09.2017 - Initial meeting with Simon](https://github.com/Per-Morten/imt4886_game_lobby/wiki/initial-product-owner-meeting-04-09-2017)
 * [02.10.2017 - Meeting with Simon](https://github.com/Per-Morten/imt4886_game_lobby/wiki/product-owner-meeting-02-10-2017)
+* [04.09.2017 - Initial meeting with Simon](https://github.com/Per-Morten/imt4886_game_lobby/wiki/initial-product-owner-meeting-04-09-2017)
 
 Other
 * [11.11.2017 - Looking at learning outcomes](https://github.com/Per-Morten/imt4886_game_lobby/wiki/Looking-at-learning-outcomes---11.11.2017)
